@@ -10,7 +10,7 @@ src/studio/                – Flutter 客户端（写入口：报价与合同�
     widgets/             – 共享组件（状态徽章等）
   assets/data/           – JSON seed 数据
   test/                  – 组件测试
-src/site/                  – 展示站（React + Vite，业务定位与边界，site/* tag 发布）
+src/site/                  – 展示站（React + Vite，业务定位与边界）；无发布流水线，business.quanttide.com 与 qtbusiness-site 已随旧商务站下线
 src/lite/                  – 轻量查看端（React + Vite，微信式三页签，只看不建，lite/* tag 发布）
 src/provider/              – 服务端骨架（Go 标准库，/healthz，读取通道按需立项）
 docs/                      – 工作文档
